@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\if1\if1\bin\Debug\if1.exe.config
+C:\Users\aluno\source\repos\if1\if1\bin\Debug\if1.exe
+C:\Users\aluno\source\repos\if1\if1\bin\Debug\if1.pdb
+C:\Users\aluno\source\repos\if1\if1\obj\Debug\if1.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\if1\if1\obj\Debug\if1.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\if1\if1\obj\Debug\if1.exe
+C:\Users\aluno\source\repos\if1\if1\obj\Debug\if1.pdb
+C:\Users\aluno\source\repos\if1\if1\obj\Debug\if1.exe.config

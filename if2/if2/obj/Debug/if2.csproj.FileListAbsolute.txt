@@ -1,0 +1,7 @@
+C:\Users\aluno\source\repos\if2\if2\bin\Debug\if2.exe.config
+C:\Users\aluno\source\repos\if2\if2\bin\Debug\if2.exe
+C:\Users\aluno\source\repos\if2\if2\bin\Debug\if2.pdb
+C:\Users\aluno\source\repos\if2\if2\obj\Debug\if2.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\if2\if2\obj\Debug\if2.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\if2\if2\obj\Debug\if2.exe
+C:\Users\aluno\source\repos\if2\if2\obj\Debug\if2.pdb
